@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Airflow local state (metadata DB and config with secret keys)
+airflow_home/airflow.db*
+airflow_home/airflow.cfg
+airflow_home/logs/
+airflow_home/*.pid

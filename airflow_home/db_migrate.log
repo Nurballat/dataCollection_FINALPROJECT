@@ -1,0 +1,16 @@
+2026-12-13T19:02:39.709305Z [info     ] Performing upgrade to the metadata database [airflow.cli.commands.db_command] loc=db_command.py:134 url='sqlite:////Users/nurbolat/Desktop/data collection/final/airflow_home/airflow.db'
+2026-12-13T19:02:40.112832Z [info     ] Context impl SQLiteImpl.       [alembic.runtime.migration] loc=migration.py:205
+2026-12-13T19:02:40.112965Z [info     ] Will assume non-transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-12-13T19:02:40.290082Z [info     ] Context impl SQLiteImpl.       [alembic.runtime.migration] loc=migration.py:205
+2026-12-13T19:02:40.290164Z [info     ] Will assume non-transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-12-13T19:02:40.290332Z [info     ] Creating Airflow database tables from the ORM [airflow.utils.db] loc=db.py:750
+2026-12-13T19:02:40.290380Z [info     ] Creating global lock context   [airflow.utils.db] loc=db.py:731
+2026-12-13T19:02:40.290428Z [info     ] Pool status: Pool size: 5  Connections in pool: 0 Current Overflow: -4 Current Checked out connections: 1 [airflow.utils.db] loc=db.py:734
+2026-12-13T19:02:40.290455Z [info     ] Creating metadata              [airflow.utils.db] loc=db.py:736
+2026-12-13T19:02:40.317770Z [info     ] Getting alembic config         [airflow.utils.db] loc=db.py:739
+2026-12-13T19:02:40.318201Z [info     ] Stamping migration head        [airflow.utils.db] loc=db.py:742
+2026-12-13T19:02:40.318752Z [info     ] Context impl SQLiteImpl.       [alembic.runtime.migration] loc=migration.py:205
+2026-12-13T19:02:40.318796Z [info     ] Will assume non-transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-12-13T19:02:40.343606Z [info     ] Running stamp_revision  -> b4f1a7d2c903 [alembic.runtime.migration] loc=migration.py:611
+2026-12-13T19:02:40.344115Z [info     ] Airflow database tables created [airflow.utils.db] loc=db.py:745
+2026-12-13T19:02:40.395393Z [info     ] Database migration done!       [airflow.cli.commands.db_command] loc=db_command.py:152

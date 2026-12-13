@@ -1,0 +1,6 @@
+.venv
+airflow_home
+data
+src
+__pycache__
+run_pipeline.py
